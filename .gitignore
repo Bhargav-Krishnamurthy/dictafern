@@ -1,0 +1,46 @@
+# Personal settings, credentials and signing material
+/config.json
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.keychain*
+*.cer
+*.secrets
+
+# Unrelated local projects and private data
+/ask_my_screen/
+/recordings/
+/transcripts/
+*.log
+*.wav
+*.m4a
+*.mp3
+*.aiff
+*.caf
+
+# Dependencies, models and native builds
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+models/
+*.safetensors
+*.npz
+*.onnx
+*.gguf
+*.bin
+*.dylib
+*.so
+*.app/
+*.dmg
+*.pkg
+*.zip
+dist/
+build/

@@ -1,0 +1,8 @@
+{
+  "hotkey": "right_option",
+  "whisper_model": "mlx-community/whisper-large-v3-turbo",
+  "ollama_model": "qwen2.5:7b",
+  "ollama_url": "http://localhost:11434/api/generate",
+  "cleanup_enabled": true,
+  "min_duration": 0.3
+}
